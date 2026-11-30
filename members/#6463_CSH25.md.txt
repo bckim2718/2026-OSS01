@@ -1,6 +1,0 @@
-#6463_csh0308sd-gif.md
-
-- 닉네임 : CSH25
-- 전공 : 컴퓨터소프트웨어
-- 좋아하는 소프트웨어 : Git
-- 오늘 배운 것 한 줄 : Github 방법, push, branch
