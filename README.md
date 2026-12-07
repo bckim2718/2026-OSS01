@@ -104,6 +104,7 @@ feature/lyj070208-ui-glossary
 
 26125120 유재경
 
+26124805 김연재
 
 
 
@@ -118,6 +119,10 @@ feature/lyj070208-ui-glossary
  origin/feature/psj3916-glossary
 
 
+
 26125161 이상민
 
  feature/Ife0123-glossary
+
+ 26124805 김연재
+ 1d18200211c3457c1bcb686aad8c1ef84d1cd411
