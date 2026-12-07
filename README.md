@@ -16,6 +16,7 @@
 
 
 
+
 feature/lyj070208-ui-glossary
 
 
@@ -40,6 +41,7 @@ feature/lyj070208-ui-glossary
 
 
 26123397 이하린
+
 
 
 26125041 송현준
@@ -75,6 +77,7 @@ feature/lyj070208-ui-glossary
 
 26120913 김시환
 
+
  b2b01e1d9c913e598537afa58a9b3c5e5bf6a489
 
 26124439 하승현
@@ -103,6 +106,13 @@ feature/lyj070208-ui-glossary
 26124805 김연재
 
 
+b2b01e1d9c913e598537afa58a9b3c5e5bf6a489
+
+26123369 이채언
+
+
+
+
 
 
 
@@ -116,4 +126,7 @@ feature/lyj070208-ui-glossary
 26123763 전하윤
 
 
- 26124805 김연재
+
+
+26125264 임성윤
+
