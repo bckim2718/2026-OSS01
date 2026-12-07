@@ -2,6 +2,7 @@
 
 2026 OSS class 01
 
+
  HEAD
 26124664 강석희
 
@@ -21,4 +22,7 @@
 
 
 
+
+26124952 박형준
+feature/parkhyeongjun-glossary
 
