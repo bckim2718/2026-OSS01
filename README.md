@@ -5,7 +5,12 @@
 
 
 
- HEAD
+
+
+# 2026-OSS01
+
+2026 OSS class 01
+origin/feature/psj3916-glossary
 
 
 
@@ -15,7 +20,7 @@
 
 
 
-HEAD
+
 
 26124664 강석희
 
@@ -42,6 +47,8 @@ HEAD
 
 
 26124909 나우성
+ origin/feature/psj3916-glossary
+
 
 
 
@@ -61,6 +68,8 @@ HEAD
  b2b01e1d9c913e598537afa58a9b3c5e5bf6a489
 
 26124439 하승현
+ origin/feature/psj3916-glossary
+
 
 
 
@@ -72,6 +81,8 @@ HEAD
 26121329 김현재
 
 24116152 신대현
+ origin/feature/psj3916-glossary
+
 
 
 
@@ -79,3 +90,14 @@ HEAD
 26125120 유재경
 
 
+
+
+
+
+
+
+
+
+26121711 박석진
+
+ origin/feature/psj3916-glossary
