@@ -2,22 +2,30 @@
 
 
 
+# 2026-OSS01
+
+2026 OSS class 01
+
+
+26124859 김태이
+
+
+7a9916345a2458cd36bc30c981bb98ca4fd0d08c
+
 
 
 
 
 HEAD
 
+feature/lyj070208-ui-glossary
 
 
 
 
 
 
-
-
-HEAD
-
+7a9916345a2458cd36bc30c981bb98ca4fd0d08c
 26124664 강석희
 
 
@@ -41,14 +49,18 @@ HEAD
 
 
 26147706 윌리엄
+8f3d2e88883a989262e48ba5f339a3c16e171b0e
+feature/lyj070208-ui-glossary
 
 
 
 26124909 나우성
+ origin/feature/psj3916-glossary
 
 
 
 
+26123161 이예준
 
 
 
@@ -65,6 +77,8 @@ HEAD
  b2b01e1d9c913e598537afa58a9b3c5e5bf6a489
 
 26124439 하승현
+ origin/feature/psj3916-glossary
+
 
 
 
@@ -76,6 +90,9 @@ HEAD
 26121329 김현재
 
 24116152 신대현
+ origin/feature/psj3916-glossary
+15c2a60a46bbbb190344617c991c9bd6d5070feb
+
 
 
 
@@ -83,8 +100,25 @@ HEAD
 26125120 유재경
 
 
+
 b2b01e1d9c913e598537afa58a9b3c5e5bf6a489
 
 26123369 이채언
 
+
+
+
+
+
+
+
+
+
+
+26121711 박석진
+
+ origin/feature/psj3916-glossary
+
+
+ 26124805 김연재
 
