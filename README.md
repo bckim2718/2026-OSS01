@@ -2,14 +2,26 @@
 
 
 
+# 2026-OSS01
+
+2026 OSS class 01
 
 
+26124859 김태이
 
+
+7a9916345a2458cd36bc30c981bb98ca4fd0d08c
 
 
 
 
 feature/lyj070208-ui-glossary
+
+
+
+
+
+7a9916345a2458cd36bc30c981bb98ca4fd0d08c
 26124664 강석희
 
 
@@ -37,6 +49,8 @@ feature/lyj070208-ui-glossary
 
 
 26124909 나우성
+ origin/feature/psj3916-glossary
+
 
 
 
@@ -56,6 +70,8 @@ feature/lyj070208-ui-glossary
  b2b01e1d9c913e598537afa58a9b3c5e5bf6a489
 
 26124439 하승현
+ origin/feature/psj3916-glossary
+
 
 
 
@@ -67,6 +83,9 @@ feature/lyj070208-ui-glossary
 26121329 김현재
 
 24116152 신대현
+ origin/feature/psj3916-glossary
+15c2a60a46bbbb190344617c991c9bd6d5070feb
+
 
 
 
@@ -74,3 +93,14 @@ feature/lyj070208-ui-glossary
 26125120 유재경
 
 
+
+
+
+
+
+
+
+
+26121711 박석진
+
+ origin/feature/psj3916-glossary
