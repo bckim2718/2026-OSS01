@@ -2,20 +2,20 @@
 
 
 
-
-
-
-
-
 # 2026-OSS01
 
 2026 OSS class 01
-origin/feature/psj3916-glossary
+
+
+26124859 김태이
+
+
+7a9916345a2458cd36bc30c981bb98ca4fd0d08c
 
 
 
 
-
+feature/lyj070208-ui-glossary
 
 
 
@@ -26,6 +26,9 @@ origin/feature/psj3916-glossary
 
 
  feature/Ife0123-glossary
+
+7a9916345a2458cd36bc30c981bb98ca4fd0d08c
+ 76e0f960a083c47416617da5c46772f7cbac0e75
 26124664 강석희
 
 
@@ -48,6 +51,8 @@ origin/feature/psj3916-glossary
 
 
 26147706 윌리엄
+8f3d2e88883a989262e48ba5f339a3c16e171b0e
+feature/lyj070208-ui-glossary
 
 8f3d2e88883a989262e48ba5f339a3c16e171b0e
  feature/Ife0123-glossary
@@ -60,7 +65,7 @@ origin/feature/psj3916-glossary
 
 
 
-
+26123161 이예준
 
 
 
@@ -91,6 +96,7 @@ origin/feature/psj3916-glossary
 
 24116152 신대현
  origin/feature/psj3916-glossary
+15c2a60a46bbbb190344617c991c9bd6d5070feb
 
 
 
