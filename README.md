@@ -121,5 +121,3 @@ b2b01e1d9c913e598537afa58a9b3c5e5bf6a489
  origin/feature/psj3916-glossary
 
 
- 26124805 김연재
-
