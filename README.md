@@ -2,6 +2,7 @@
 
 2026 OSS class 01
 
+
  HEAD
 26124664 강석희
 
@@ -20,5 +21,6 @@
 
 
 
+26125540 엄강혁
 
-
+feature/sanggalchi1-glossary
